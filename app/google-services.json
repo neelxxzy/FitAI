@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264291434955",
+    "project_id": "fitai-fc026",
+    "storage_bucket": "fitai-fc026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264291434955:android:c8d90aab09c72097eeb64e",
+        "android_client_info": {
+          "package_name": "com.fitai.fitai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIoSGvx_ITa2FJi5Ua-H7uQHT-VbOeUCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
